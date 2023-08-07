@@ -4,7 +4,7 @@ Welcome to my wiki for my Student Database (stu-db) project! I hope to explore t
 # Student Alcohol Consumption
 [This dataset](https://www.kaggle.com/datasets/uciml/student-alcohol-consumption) was provided by UCI Machine Learning through Kaggle. I will paste the supplementary information below.
 
-Attributes for both student-mat.csv (Math course) and student-por.csv (Portuguese language course) datasets:
+30 attributes for both student-mat.csv (Math course) and student-por.csv (Portuguese language course) datasets:
 * school - student's school (binary: 'GP' - Gabriel Pereira or 'MS' - Mousinho da Silveira)
 * sex - student's sex (binary: 'F' - female or 'M' - male)
 * age - student's age (numeric: from 15 to 22)
