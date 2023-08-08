@@ -24,7 +24,7 @@ To balance the needs for minimal redundancy, efficient querying, and consistent 
 * Mjob - mother's job (nominal: 'teacher', 'health' care related, civil 'services' (e.g. administrative or police), 'at_home' or 'other')
 * Fjob - father's job (nominal: 'teacher', 'health' care related, civil 'services' (e.g. administrative or police), 'at_home' or 'other')
 
-**Time_Schedule**
+**Time_Distribution**
 * traveltime - home to school travel time (numeric: 1 - <15 min., 2 - 15 to 30 min., 3 - 30 min. to 1 hour, or 4 - >1 hour)
 * studytime - weekly study time (numeric: 1 - <2 hours, 2 - 2 to 5 hours, 3 - 5 to 10 hours, or 4 - >10 hours)
 * activities - extra-curricular activities (binary: yes or no)
@@ -32,7 +32,7 @@ To balance the needs for minimal redundancy, efficient querying, and consistent 
 * freetime - free time after school (numeric: from 1 - very low to 5 - very high)
 * goout - going out with friends (numeric: from 1 - very low to 5 - very high)
 
-**Transcript_Records**
+**Course_Records**
 * absences - number of school absences (numeric: from 0 to 93)
 * failures - number of past class failures (numeric: n if 1<=n<3, else 4)
 
