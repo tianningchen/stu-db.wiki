@@ -71,4 +71,5 @@ Again, because I have a very clean dataset, and I won't be changing or adding an
 However, I do have some ideas about better ways to streamline my data, but am unsure about the implementation right now. For example, I think it might be useful to create a scale of alcohol consumption and assign a category to each student so that I don't always have to reference the entire Alcohol_Consumption entity set. 
 
 # Entity-Relationship Diagram
+Here is a link to my ERD diagram as a mwb file!
 <img width="682" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/ed38cf7a-69a4-46a3-9b34-100552966b9d">
