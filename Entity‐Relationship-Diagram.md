@@ -42,7 +42,7 @@ To balance the needs for minimal redundancy, efficient querying, and consistent 
 * paid - extra paid classes within the course subject (Math or Portuguese) (binary: yes or no)
 * internet - Internet access at home (binary: yes or no)
 
-**Alcohol**
+**Alcohol_Consumption**
 * Dalc - workday alcohol consumption (numeric: from 1 - very low to 5 - very high)
 * Walc - weekend alcohol consumption (numeric: from 1 - very low to 5 - very high)
 
