@@ -1,4 +1,4 @@
-To balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the attributes of the given datasheet into the following categories:
+To balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the 30 attributes of the given datasheet into the following categories:
 
 **Student_Medical (Med)**
 * sex - student's sex (binary: 'F' - female or 'M' - male)
