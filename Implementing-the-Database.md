@@ -19,3 +19,6 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 > \-   change all yes/no responses to y/n <br />
 > \-   merge the data from students taking math and students taking portuguese into one table before <br />
 > \-   decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
+
+* It took me a while to figure out the correct command to search for duplicates of sections of tuples in other tables. This was the key to combining the student math and student portuguese tables, because all of the data was the same for each student except 
+<img width="943" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a088383d-c022-4f91-910c-d484fdb3ae95">
