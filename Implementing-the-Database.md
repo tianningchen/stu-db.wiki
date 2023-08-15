@@ -16,6 +16,6 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <img width="1014" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/428002ca-ec35-4cde-b605-9b4ac504c9e6">
 
 * Since my data is very clean, I didn't need to update any data in the csv before I imported, nor did I need to do post-import clean up. However, I did decide to implement some changes that I had planned previously to make my data selection easier (see [Build Database Plan](https://github.com/tianningchen/stu-db/wiki/Build-Database-Plan))
-> * change all yes/no responses to y/n
-> * merge the data from students taking math and students taking portuguese into one table before
-> * decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
+> - change all yes/no responses to y/n
+> - merge the data from students taking math and students taking portuguese into one table before
+> - decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
