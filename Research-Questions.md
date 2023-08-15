@@ -1,10 +1,15 @@
 # Preliminary Thoughts
 Upon finding this database, the broad range of data collected intrigued me. I thought it was interesting how the various attributes reflected the surveyer's possible ideas about what factors influence alcohol consumption (or are themselves influenced?). I will list some of the questions that first popped into my head, including ones completely unrelated to alcohol consumption:
 * What distinguishes students who drink more alcohol and get good grades, versus those that drink more alcohol and get worse grades?
-* How do family size, cohabitation status, reason for choosing the school (for the case of "close to home"), and family educational support relate to the familial relationship quality score given by a student?
+* **How do family size, cohabitation status, reason for choosing the school (for the case of "close to home"), and family educational support relate to the familial relationship quality score given by a student?**
 * What is the balance of traveltime, family size, studytime, health status, and absences for students with lower/higher grades?
 * Is there a common thread across people who have more/less freetime, romantic status, going out time, extracurricular time, and alcohol consumption on weekdays/ends?
 * How does reason for choosing a school change with family education status and educational support?
 
 # Querying the Database
-* After building up the database, it's finally time to try a query and see what insights might come from it! I decided to look into something along the lines of my first question, examining the complex relationship between alcohol and grades. 
+To see a more detailed breakdown of what I looked at, please see this [Query_StuDB SQL Script]().
+* After building up the database, it's finally time to try a query and see what insights might come from it! I decided to look into something along the lines of my second question, taking a peek into the complex relationship between family and education.
+* At first, I tried looking at all of the factors I mentioned above, but I soon realized I would need to hone in on a few aspects to actually glean information from it. I tried multiple angles, but this question's results ended up intriguing me the most: **How does the family relationship score given by a student reflect the family's educational support of the student and the student's reason for even going to the school in the first place?**
+* The data is quite interesting, but opens up more questions than it answers. I thought it was interesting to see how the lowest average family score was found among students who said they chose the school because it was _close_ to home, whereas the highest average family score was found among students who said they chose the school because of its reputation, and coincidentally had the highest percent of family educational support. I wondered why students who wanted to stay closer to home might have a lower average relationship score? If statistically significant, does it reflect strife at home or a difference in mindset / understanding the question? Was the reasoning of "closer to home" chosen by the student, or what the parents wanted for the student? Is the sample size just not big enough? This and many other interesting questions could lead down many a rabbit hole for anyone examining this dataset.
+
+<img width="398" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/4562cd6e-7c0d-4d02-a396-3bff1c692bf0">
