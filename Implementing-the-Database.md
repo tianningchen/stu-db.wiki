@@ -27,8 +27,8 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <img width="947" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/d1a0ad84-f2fe-4a26-b8de-86981f578378">
 
 * Finally, after clearing these two challenges, I was **able to decompose all of my data** down the way that I wanted to!! I checked to make sure every table had the right number of rows (1005 total unique students; 649 in Portuguese and 395 in math; 39 in both classes) which they did!
-<img width="557" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a4d2d592-3cf7-4a02-8c04-714319eb76a9">
-<img width="539" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bcd3bc1-8551-45a5-b7f6-553ca271566e">
-<img width="548" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/db827da1-3e26-484c-95ed-026fce23bcd7">
-<img width="668" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
+<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a4d2d592-3cf7-4a02-8c04-714319eb76a9">
+<img width="600" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bcd3bc1-8551-45a5-b7f6-553ca271566e">
+<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/db827da1-3e26-484c-95ed-026fce23bcd7">
+<img width="700" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
 
