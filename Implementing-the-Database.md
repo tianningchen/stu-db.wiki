@@ -1,9 +1,21 @@
 # Creating the Schema
-* Because I already created the ERD using MySQL Workbench, I was able to utilize a really helpful tool called "Forward Engineering" where the table schema are generated automatically based on the constraints I already detailed manually in my model! Using this option, I got the SQL script generated and ran it.
-* I did run into a problem with the "duplicate foreign key constraint name", but I was able to bypass this by just changing the name of the constraint without changing the name of the keys. This was just an administrative modification. Thus I was able to maintain cohesive naming but also differentiate the constraint processes between tables in my code. 
+* Because I already created the ERD using MySQL Workbench, I was able to utilize a really helpful **tool called "Forward Engineering"** where the table schema are generated automatically based on the constraints I already detailed manually in my model! Using this option, I got the SQL script generated and ran it.
+* I did run into a **problem with the "duplicate foreign key constraint name"**, but I was able to bypass this by just changing the name of the constraint without changing the name of the keys. This was just an administrative modification. Thus I was able to maintain cohesive naming but also differentiate the constraint processes between tables in my code. 
 Below, I show an image of how I "Forward Engineered" my ERD into table schemas and [here I link the corresponding SQL script]().
+<br />
 <img width="572" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/37c38bd6-52b7-44ad-880b-3a7fd4d8dc9d">
 <br />
 <img width="303" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/61b4093b-472c-4dc7-987b-d26da37f0b93">
 <img width="268" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/03e3dde8-9464-43a2-97d1-ddfba48394ac">
 
+# Importing the Data
+* I began by using another great MySQL Workbench functionality called "Table Data Import Wizard"
+<br />
+<img width="231" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/78865d5e-b580-4f71-9fff-ec6c2dcb56d6">
+<br />
+<img width="1014" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/428002ca-ec35-4cde-b605-9b4ac504c9e6">
+
+* Since my data is very clean, I didn't need to update any data in the csv before I imported, nor did I need to do post-import clean up. However, I did decide to implement some changes that I had planned previously to make my data selection easier (see [Build Database Plan](https://github.com/tianningchen/stu-db/wiki/Build-Database-Plan))
+> * change all yes/no responses to y/n
+> * merge the data from students taking math and students taking portuguese into one table before
+> * decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
