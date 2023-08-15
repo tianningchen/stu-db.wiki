@@ -9,6 +9,7 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <img width="268" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/03e3dde8-9464-43a2-97d1-ddfba48394ac">
 
 # Importing the Data
+_If you'd like to see the entirety of my data importation process, please see this [Import_Data SQL script]()._
 * I began by using another great MySQL Workbench functionality called "Table Data Import Wizard"
 <br />
 <img width="231" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/78865d5e-b580-4f71-9fff-ec6c2dcb56d6">
@@ -19,8 +20,6 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 > \-   change all yes/no responses to y/n --> DISCARDED THIS IDEA because it's actually harder to read the difference between 'y'/'n' <br />
 > \-   merge the data from students taking math and students taking portuguese into one table before (more details below!) <br />
 > \-   decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
-
-If you'd like to see the entirety of my data importation process, please see this [Import_Data SQL script]().
 
 * The first thing I realized was that I forgot to make separate math and Portuguese grades tables in my schema plan. I realized this made redundant the attributes in my courses table for whether or not a student was taking math or Portuguese. I removed the redundancy by creating the two new tables. This part was easy. However, because both tables would need to use a centralized/standardized sid (primary key student ID), I had to learn some new skills to keep my system clean!
 * It took me a while to figure out the correct **command to search for duplicates of sections of tuples in other tables**. This was the key to combining the student math and student portuguese tables, because all of the data was the same for each student except the three grades for each class: G1, G2, G3.
