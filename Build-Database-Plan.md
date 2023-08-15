@@ -82,6 +82,6 @@ However, I do have some ideas about better ways to streamline my data, but am un
 * Another import(ant) thing to note, however, is that I do have **two csv files**, as the survey data was collected from students in a math class as well as a Portuguese class. Therefore, there may be some repeat tuples that I need to watch out for. I believe if I add two columns for math/Portuguese class in the Course_Records table, I could keep information about which class the student filled the survey out (while preserving `atomicity`, so there's not a multi-valued "classes" attribute) but eliminate redundant rows. I think I will do this using the DISTINCT command in SQL, but might need to troubleshoot this later.
 
 # Entity-Relationship Diagram
-Here is a link to my ERD diagram as a [mwb file](https://github.com/tianningchen/stu-db/blob/main/stu-db_erd.mwb)! (It has been changed since the original upload, as I've updated it to have Math & Portuguese Grades tables which replace two columns in the Courses table
+Here is a link to my ERD diagram as a [mwb file](https://github.com/tianningchen/stu-db/blob/main/stu_db_erd.mwb)! (It has been changed since the original upload, as I've updated it to have Math & Portuguese Grades tables which replace two columns in the Courses table
 <img width="810" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/99dbb700-3572-455a-bf68-6b5b958832d8">
 
