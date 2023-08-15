@@ -41,7 +41,7 @@ These grades are related with the course subject, Math or Portuguese:
 * G2 - second period grade (numeric: from 0 to 20)
 * G3 - final grade (numeric: from 0 to 20, output target)
 
-Additional note: there are several (382) students that belong to both datasets. These students can be identified by searching for identical attributes that characterize each student, as shown in the annexed R file.
+Additional note: Kaggle's description of this dataset says that "there are several (382) students that belong to both datasets. These students can be identified by searching for identical attributes that characterize each student, as shown in the annexed R file." However, upon my research, only 39 students are in both classes, by searching for equivalence across all attributes given in the tables. When I examined the R file, only 13 attributes were checked for equivalence, and I believe that evaluation was incorrect.
 
 # Source Information
 P. Cortez and A. Silva. Using Data Mining to Predict Secondary School Student Performance. In A. Brito and J. Teixeira Eds., Proceedings of 5th FUture BUsiness TEChnology Conference (FUBUTEC 2008) pp. 5-12, Porto, Portugal, April, 2008, EUROSIS, ISBN 978-9077381-39-7.
