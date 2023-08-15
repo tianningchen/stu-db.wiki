@@ -1,6 +1,5 @@
 # Organizing The Data
-## Preliminary Categories
-To balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the 33 (or 36, if a student is in both math and portuguese classes) attributes of the given datasheet into the following categories:
+**Preliminary Categories**: to balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the 33 (or 36, if a student is in both math and portuguese classes) attributes of the given datasheet into the following categories:
 
 **Student_Medical (Med)**
 * sex - student's sex (binary: 'F' - female or 'M' - male)
