@@ -1,6 +1,6 @@
 # Organizing The Data
 ## Preliminary Categories
-To balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the 30 (plus 2 of my own) attributes of the given datasheet into the following categories:
+To balance the needs for minimal redundancy, efficient querying, and consistent data, I decided to split up the 33 (or 36, if a student is in both math and portuguese classes) attributes of the given datasheet into the following categories:
 
 **Student_Medical (Med)**
 * sex - student's sex (binary: 'F' - female or 'M' - male)
@@ -37,8 +37,8 @@ To balance the needs for minimal redundancy, efficient querying, and consistent 
 **Course_Records (Courses)**
 * absences - number of school absences (numeric: from 0 to 93)
 * failures - number of past class failures (numeric: n if 1<=n<3, else 4)
-* math - (binary: yes or no)
-* portuguese - (binary: yes or no)
+* [deleted] math - (binary: yes or no)
+* [deleted] portuguese - (binary: yes or no)
 
 **Academic_Support (Supp)**
 * schoolsup - extra educational support (binary: yes or no)
@@ -49,6 +49,16 @@ To balance the needs for minimal redundancy, efficient querying, and consistent 
 **Alcohol_Consumption (Alc)**
 * Dalc - workday alcohol consumption (numeric: from 1 - very low to 5 - very high)
 * Walc - weekend alcohol consumption (numeric: from 1 - very low to 5 - very high)
+
+**Math_Grades (Math)**
+* mG1 - first period grade (numeric: from 0 to 20)
+* mG2 - second period grade (numeric: from 0 to 20)
+* mG3 - final grade (numeric: from 0 to 20, output target)
+
+**Portuguese_Grades (Port)**
+* pG1 - first period grade (numeric: from 0 to 20)
+* pG2 - second period grade (numeric: from 0 to 20)
+* pG3 - final grade (numeric: from 0 to 20, output target)
 
 _*noting that these questions don't allow for many non-conventional family structures, descriptive non-binary answers, etc._
 
@@ -72,5 +82,6 @@ However, I do have some ideas about better ways to streamline my data, but am un
 * Another import(ant) thing to note, however, is that I do have **two csv files**, as the survey data was collected from students in a math class as well as a Portuguese class. Therefore, there may be some repeat tuples that I need to watch out for. I believe if I add two columns for math/Portuguese class in the Course_Records table, I could keep information about which class the student filled the survey out (while preserving `atomicity`, so there's not a multi-valued "classes" attribute) but eliminate redundant rows. I think I will do this using the DISTINCT command in SQL, but might need to troubleshoot this later.
 
 # Entity-Relationship Diagram
-Here is a link to my ERD diagram as a [mwb file](https://github.com/tianningchen/stu-db/blob/main/stu-db_erd.mwb)!
-<img width="682" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/ed38cf7a-69a4-46a3-9b34-100552966b9d">
+Here is a link to my ERD diagram as a [mwb file](https://github.com/tianningchen/stu-db/blob/main/stu-db_erd.mwb)! (It has been changed since the original upload, as I've updated it to have Math & Portuguese Grades tables which replace two columns in the Courses table
+<img width="810" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/99dbb700-3572-455a-bf68-6b5b958832d8">
+
