@@ -1,7 +1,7 @@
 # Creating the Schema
 * Because I already created the ERD using MySQL Workbench, I was able to utilize a really helpful **tool called "Forward Engineering"** where the table schema are generated automatically based on the constraints I already detailed manually in my model! Using this option, I got the SQL script generated and ran it.
 * I did run into a **problem with the "duplicate foreign key constraint name"**, but I was able to bypass this by just changing the name of the constraint without changing the name of the keys. This was just an administrative modification. Thus I was able to maintain cohesive naming but also differentiate the constraint processes between tables in my code. 
-Below, I show an image of how I "Forward Engineered" my ERD into table schemas and [here I link the corresponding SQL script]().
+Below, I show an image of how I "Forward Engineered" my ERD into table schemas and here I link the corresponding [Create_Schemas SQL script]().
 <br />
 <img width="572" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/37c38bd6-52b7-44ad-880b-3a7fd4d8dc9d">
 <br />
@@ -15,11 +15,14 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <br />
 <img width="1014" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/428002ca-ec35-4cde-b605-9b4ac504c9e6">
 
-* Since my data is very clean, I didn't need to update any data in the csv before I imported, nor did I need to do post-import clean up. However, I did decide to implement some changes that I had planned previously to make my data selection easier (see [Build Database Plan](https://github.com/tianningchen/stu-db/wiki/Build-Database-Plan))
-> \-   change all yes/no responses to y/n <br />
-> \-   merge the data from students taking math and students taking portuguese into one table before <br />
+* Since my data is very clean, I didn't need to update any data in the csv before I imported, nor did I need to do post-import clean up. However, I did attempt to implement some changes that I had planned previously to make my data selection easier (see [Build Database Plan](https://github.com/tianningchen/stu-db/wiki/Build-Database-Plan))
+> \-   change all yes/no responses to y/n --> DISCARDED THIS IDEA because it's actually harder to read the difference between 'y'/'n' <br />
+> \-   merge the data from students taking math and students taking portuguese into one table before (more details below!) <br />
 > \-   decomposing the data (somewhat normalizing it) and sending it into subtables as planned by my schemas
 
+If you'd like to see the entirety of my data importation process, please see this [Import_Data SQL script]().
+
+* The first thing I realized was that I forgot to make separate math and Portuguese grades tables in my schema plan. I realized this made redundant the attributes in my courses table for whether or not a student was taking math or Portuguese. I removed the redundancy by creating the two new tables. This part was easy. However, because both tables would need to use a centralized/standardized sid (primary key student ID), I had to learn some new skills to keep my system clean!
 * It took me a while to figure out the correct **command to search for duplicates of sections of tuples in other tables**. This was the key to combining the student math and student portuguese tables, because all of the data was the same for each student except the three grades for each class: G1, G2, G3.
 <img width="943" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a088383d-c022-4f91-910c-d484fdb3ae95">
 
@@ -32,3 +35,5 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bc11dae2-2b19-4e5c-a7a6-3755b2666a74">
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
 
+# Querying the Database
+* After a hard day's work of building the database, it's time to see what insights can come from it. I decided to look into
