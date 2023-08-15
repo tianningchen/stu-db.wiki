@@ -37,9 +37,9 @@ Welcome to my wiki for my Student Database (stu-db) project! I hope to explore t
 * absences - number of school absences (numeric: from 0 to 93)
 
 These grades are related with the course subject, Math or Portuguese:
-G1 - first period grade (numeric: from 0 to 20)
-G2 - second period grade (numeric: from 0 to 20)
-G3 - final grade (numeric: from 0 to 20, output target)
+* G1 - first period grade (numeric: from 0 to 20)
+* G2 - second period grade (numeric: from 0 to 20)
+* G3 - final grade (numeric: from 0 to 20, output target)
 
 Additional note: there are several (382) students that belong to both datasets. These students can be identified by searching for identical attributes that characterize each student, as shown in the annexed R file.
 
