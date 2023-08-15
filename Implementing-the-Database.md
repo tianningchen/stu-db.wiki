@@ -1,7 +1,7 @@
 # Creating the Schema
 * Because I already created the ERD using MySQL Workbench, I was able to utilize a really helpful **tool called "Forward Engineering"** where the table schema are generated automatically based on the constraints I already detailed manually in my model! Using this option, I got the SQL script generated and ran it.
 * I did run into a **problem with the "duplicate foreign key constraint name"**, but I was able to bypass this by just changing the name of the constraint without changing the name of the keys. This was just an administrative modification. Thus I was able to maintain cohesive naming but also differentiate the constraint processes between tables in my code. 
-Below, I show an image of how I "Forward Engineered" my ERD into table schemas and here I link the corresponding [Create_Schemas SQL script]().
+Below, I show an image of how I "Forward Engineered" my ERD into table schemas and here I link the corresponding [Create_Schemas SQL script](https://github.com/tianningchen/stu-db/blob/main/m3_create_schemas.sql).
 <br />
 <img width="572" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/37c38bd6-52b7-44ad-880b-3a7fd4d8dc9d">
 <br />
@@ -9,7 +9,7 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 <img width="268" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/03e3dde8-9464-43a2-97d1-ddfba48394ac">
 
 # Importing the Data
-_If you'd like to see the entirety of my data importation process, please see this [Import_Data SQL script]()._
+_If you'd like to see the entirety of my data importation process, please see this [Import_Data SQL script](https://github.com/tianningchen/stu-db/blob/main/m3_import_data.sql)._
 * I began by using another great MySQL Workbench functionality called "Table Data Import Wizard"
 <br />
 <img width="231" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/78865d5e-b580-4f71-9fff-ec6c2dcb56d6">
