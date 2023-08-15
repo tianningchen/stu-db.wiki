@@ -29,6 +29,6 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 * Finally, after clearing these two challenges, I was **able to decompose all of my data** down the way that I wanted to!! I checked to make sure every table had the right number of rows (1005 total unique students; 649 in Portuguese and 395 in math; 39 in both classes) which they did!
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a4d2d592-3cf7-4a02-8c04-714319eb76a9">
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bcd3bc1-8551-45a5-b7f6-553ca271566e">
-<img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/db827da1-3e26-484c-95ed-026fce23bcd7">
+<img width="669" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bc11dae2-2b19-4e5c-a7a6-3755b2666a74">
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
 
