@@ -36,4 +36,4 @@ If you'd like to see the entirety of my data importation process, please see thi
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
 
 # Querying the Database
-* After a hard day's work of building the database, it's time to see what insights can come from it. I decided to look into
+Apologies for the confusion, I decided to change my wiki layout so please [click on this link to see my querying instead!!](https://github.com/tianningchen/stu-db/wiki/Research-Questions)
