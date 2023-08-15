@@ -22,8 +22,8 @@ Below, I show an image of how I "Forward Engineered" my ERD into table schemas a
 
 * It took me a while to figure out the correct **command to search for duplicates of sections of tuples in other tables**. This was the key to combining the student math and student portuguese tables, because all of the data was the same for each student except 
 <img width="943" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/a088383d-c022-4f91-910c-d484fdb3ae95">
-
 <br />
+
 * The next thing that took me a long time was figuring out **how to assign unique IDs ("sid" my primary key!) to all the students**. After assigning IDs to all the students who took portuguese, I only wanted to assign IDs to math students only if they didn't already have one (starting at 650, because there were 649 students in the portuguese class). After some tinkering I figured it out!! Below in the screenshot you can see how the math students who already got assigned an ID have a null value for sid, and everyone has a cleanly incrementing sid value. (I couldn't figure out how to also show the IDs for students in both classes, as SQL's UPDATE function has a strong distaste for self-referencing queries, which made it difficult to subquery for the correct ID from another table.)
 <img width="947" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/d1a0ad84-f2fe-4a26-b8de-86981f578378">
 
