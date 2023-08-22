@@ -33,6 +33,3 @@ _If you'd like to see the entirety of my data importation process, please see th
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bcd3bc1-8551-45a5-b7f6-553ca271566e">
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bc11dae2-2b19-4e5c-a7a6-3755b2666a74">
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/bd14969a-cb37-4666-b508-7e86d3629e95">
-
-# Querying the Database
-Apologies for the confusion, I decided to change my wiki layout so please [click on this link to see my querying instead!!](https://github.com/tianningchen/stu-db/wiki/Research-Questions)
