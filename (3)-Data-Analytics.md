@@ -39,10 +39,13 @@ Below is an example graph I made using two different methods. I found that there
 <br/>
 Then I expanded this mini query to look at the grades for the first and second term to see how _those_ related to the final cumulative grade. This was also helpful for me to see a kind of baseline positive-control-ish on what the range of correlation values could look like. I also went down a bit of a rabbit hole trying to visualize this one :). It's a pretty shabby and inflexible display, so I need to research the better ggplot version <br/>
 <img width="300" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/351f8207-3360-46e6-9eae-6b08f79c0a10">
-<img width="300" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/df6fd439-67a6-40dc-a84c-a0f8df795c67">``
+<img width="300" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/df6fd439-67a6-40dc-a84c-a0f8df795c67">
 
 <br/>
-There's more example analyses I did that I won't detail here, but they were pretty cool! You can see comments in my test code for more details. Please note it took me quite some time because I've never used R before and so my cognitive speed on these tasks was quite... slow... :)
+After researching a better one using this [STHDA article](http://www.sthda.com/english/wiki/ggplot2-quick-correlation-matrix-heatmap-r-software-and-data-visualization), I was able to create one more like the one I want to see for the future!!! I learned a lot by customizing this plot and tweaking variables for positioning, labels, layout, color, etc.
+<br/>
+<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/496fe463-cda5-4202-ae30-e987c4c3ab97">
+
 
 # References
 * [Which correlation algorithm to use for which kinds of data](https://www.turintech.ai/four-methods-to-statistically-measure-your-data-correlation/) (python)
