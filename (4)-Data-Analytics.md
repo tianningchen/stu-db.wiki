@@ -9,11 +9,11 @@ To start, I list below a short synopsis of my work broken down into hourly incre
 7. Basic R tutorial
 8. Basic R tutorial
 9. Try out basic R analyses first (see test code)
-10. Try out basic R analyses first (see test code)
-11. Try out basic R analyses first (see test code)
+10. Try out basic R analyses first
+11. Try out basic R analyses first
 12. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
 13. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
-14. Code/debug correlograms
+14. Code/debug correlograms (same test code)
 15. Code/debug correlograms
 16. Code/debug correlograms
 17. Documentation of this github repo/wiki
@@ -24,12 +24,14 @@ I did some mindmapping on paper alongside research online. In order to really in
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bb84274-6a80-44ea-a4c1-571858f585a8">
 
 # Basic R Analyses
+## SQL --> R
 First thing I'd like to say is that it was really cool to see the ways that our database theoretical knowledge applied to the differently implemented languages of SQL and R. For example,
 * Data Structures: table/relations vs. dataframe & matrix objects 
 * Subqueries: SELECT columns FROM table WHERE row_condition vs. newTable <- oldTable[rowCondition, columnCondition]
 * Aggregate Functions: COUNT(*), SUM(), AVG() vs. length(), str(), class()
 
-After doing two tutorials on R, I decided to start playing around by practicing small-scale versions of my bigger question--> instead of "what factors and outcomes are most entangled in a student's familial, academic, and social life?" I started with questions like...
+## Playing Around in R
+After doing two tutorials on R, I decided to start playing around by practicing small-scale versions of my bigger question--> instead of "what factors and outcomes are most entangled in a student's familial, academic, and social life?" I got the ball rolling questions like...
 
 <br/>
 "How much correlation is there between (self-reported) time studied and the final math grade outcome?" 
@@ -37,15 +39,20 @@ Below is an example graph I made using two different methods. I found that there
 <img width="350" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/34e2fb95-0567-4bcf-994f-debf1916bc3a">
 <img width="350" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/37c6db26-4c44-49ab-9ac1-dea941af75f6">
 
-<br/>
-Then I expanded this mini query to look at the grades for the first and second term to see how _those_ related to the final cumulative grade. This was also helpful for me to see a kind of baseline positive-control-ish on what the range of correlation values could look like. I also went down a bit of a rabbit hole trying to visualize this one :). It's a pretty shabby and inflexible display, so I need to research the better ggplot version <br/>
-<img width="300" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/351f8207-3360-46e6-9eae-6b08f79c0a10">
-<img width="300" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/df6fd439-67a6-40dc-a84c-a0f8df795c67">
 
-<br/>
-After researching a better one using this [STHDA article](http://www.sthda.com/english/wiki/ggplot2-quick-correlation-matrix-heatmap-r-software-and-data-visualization), I was able to create one more like the one I want to see for the future!!! I learned a lot by customizing this plot and tweaking variables for positioning, labels, layout, color, etc.
+## Basic Comparisons in Correlation
+Then I expanded this mini query to look at the grades for the first and second term to see how _those_ related to the final cumulative grade. This was also helpful for me to see a kind of baseline positive-control-ish on what the range of correlation values could look like. The [STHDA correlation matrix article](http://www.sthda.com/english/wiki/correlation-matrix-a-quick-start-guide-to-analyze-format-and-visualize-a-correlation-matrix-using-r-software) helped me see the process of applying an algorithm to a wider set of data. I also went down a bit of a rabbit hole trying to visualize this one :). It's a pretty shabby and inflexible display, so I need to research the better ggplot version <br/>
+<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/351f8207-3360-46e6-9eae-6b08f79c0a10">
+<img width="200" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/df6fd439-67a6-40dc-a84c-a0f8df795c67">
+
+## Customized Correlation Compare: Correlograms!
+After researching a better ggplot method outlined by this [STHDA ggheatmap article](http://www.sthda.com/english/wiki/ggplot2-quick-correlation-matrix-heatmap-r-software-and-data-visualization), I was able to create a display more like the one I want to see for the future!!! I learned a lot by customizing this plot and tweaking variables for positioning, labels, layout, color, etc.
 <br/>
 <img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/496fe463-cda5-4202-ae30-e987c4c3ab97">
+
+## Examining P-Value, too!
+After learning the mechanics of this kind of display with ggplot, I also found another cool [STHDA corrplot article](http://www.sthda.com/english/wiki/visualize-correlation-matrix-using-correlogram), and ended up learning how to do it using another package!! Corrplot was really cool because the tutorial showed me how it could examine statistical significance simultaneously.
+<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/745cbe70-76c0-4bd4-b0de-082b8fcc6b14">
 
 # Larger Scale Correlogram Ideas
 I realized that even if I was able to combine multiple correlation analysis algorithms onto one heatmap/correlogram, it still wouldn't be good enough because even if I normalize the scales of the correlation output values, it's still doesn't make sense to compare the output of different algorithms. For example, say I have Pearson's -1 to 1 scores for the correlation between two numerical variables and then I have Cramer's V 0 to 1 scores for the correlation between categorical variables, even if I can make both of them on a scale from 0 to 1 (say I take the absolute value of Pearson's), it still wouldn't make sense to compare the actual numbers because the underlying mechanism for determining the score is entirely different.
