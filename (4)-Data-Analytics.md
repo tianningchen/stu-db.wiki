@@ -10,19 +10,20 @@ To start, I list below a short synopsis of my work broken down into hourly incre
 8. Basic R tutorial
 9. Try out basic R analyses first (see test code)
 10. Try out basic R analyses first (see test code)
-11. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
-12. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
-13. Code/debug correlation heatmap
-14. Code/debug correlation heatmap
-15. Code/debug correlation heatmap
-16. Documentation of this github repo/wiki
-17. Documentation on this github repo/wiki
+11. Try out basic R analyses first (see test code)
+12. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
+13. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
+14. Code/debug correlograms
+15. Code/debug correlograms
+16. Code/debug correlograms
+17. Documentation of this github repo/wiki
+18. Documentation on this github repo/wiki
 
 # Mindmapping & Decision-Making
 I did some mindmapping on paper alongside research online. In order to really investigate the questions I had at the start of the project, I realized pretty quickly I would need a more flexible and analytical language. I couldn't keep using SQL alone and needed to dive into a language like R in order to really get more customized insights. 
 <img width="400" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/5bb84274-6a80-44ea-a4c1-571858f585a8">
 
-# Basic Analyses
+# Basic R Analyses
 First thing I'd like to say is that it was really cool to see the ways that our database theoretical knowledge applied to the differently implemented languages of SQL and R. For example,
 * Data Structures: table/relations vs. dataframe & matrix objects 
 * Subqueries: SELECT columns FROM table WHERE row_condition vs. newTable <- oldTable[rowCondition, columnCondition]
@@ -46,6 +47,10 @@ After researching a better one using this [STHDA article](http://www.sthda.com/e
 <br/>
 <img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/496fe463-cda5-4202-ae30-e987c4c3ab97">
 
+# Larger Scale Correlogram Ideas
+I realized that even if I was able to combine multiple correlation analysis algorithms onto one heatmap/correlogram, it still wouldn't be good enough because even if I normalize the scales of the correlation output values, it's still doesn't make sense to compare the output of different algorithms. For example, say I have Pearson's -1 to 1 scores for the correlation between two numerical variables and then I have Cramer's V 0 to 1 scores for the correlation between categorical variables, even if I can make both of them on a scale from 0 to 1 (say I take the absolute value of Pearson's), it still wouldn't make sense to compare the actual numbers because the underlying mechanism for determining the score is entirely different.
+Here, I decided to try going back to the data itself and standardizing the _values_ so that categorical variables could be turned into numerical ones. I'm not sure if this is acceptable practice either, but I wanted to see how it would go. 
+<br/>
 
 # References
 * [Which correlation algorithm to use for which kinds of data](https://www.turintech.ai/four-methods-to-statistically-measure-your-data-correlation/) (python)
@@ -53,6 +58,7 @@ After researching a better one using this [STHDA article](http://www.sthda.com/e
 * [Numerical vs. categorical algorithms](https://stats.stackexchange.com/questions/484299/how-to-check-the-correlation-between-categorical-and-numeric-independent-variabl) (R)
 * [Great basic tutorial on correlation matrices](http://www.sthda.com/english/wiki/correlation-matrix-a-quick-start-guide-to-analyze-format-and-visualize-a-correlation-matrix-using-r-software) (R)
 * [Also tutorial ggplot which might be a faster way to do corr matrices](http://www.sthda.com/english/wiki/ggplot2-quick-correlation-matrix-heatmap-r-software-and-data-visualization) (R)
+* [Also correlogram tutorial](http://www.sthda.com/english/wiki/visualize-correlation-matrix-using-correlogram) (R)
 * [Youtube follow-along on heatmaps StatisticsGlobe](https://www.youtube.com/watch?v=xerW2TvZHbQ&ab_channel=StatisticsGlobe) (R)
 * [Github code on Cramer’s V algorithm by Julien Yacine](https://github.com/Julien-Yacine/cramer_v_heatmap/blob/master/cramer_v_heatmap.R) (R)
 * [How to access a mysql database with code by TowardsAI](https://pub.towardsai.net/data-vizualization-with-sql-a-brief-guide-4be81f02c5a0) (Python)
