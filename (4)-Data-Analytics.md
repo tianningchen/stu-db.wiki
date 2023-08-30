@@ -11,9 +11,9 @@ To start, I list below a short synopsis of my work broken down into hourly incre
 9. Try out basic R analyses first (see test code)
 10. Try out basic R analyses first
 11. Try out basic R analyses first
-12. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
-13. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
-14. Code/debug correlograms (same test code)
+12. Try out basic R analyses first
+13. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
+14. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
 15. Code/debug correlograms
 16. Code/debug correlograms
 17. Documentation of this github repo/wiki
