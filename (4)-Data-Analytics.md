@@ -63,3 +63,4 @@ Here, I decided to try going back to the data itself and standardizing the _valu
 * [Github code on Cramer’s V algorithm by Julien Yacine](https://github.com/Julien-Yacine/cramer_v_heatmap/blob/master/cramer_v_heatmap.R) (R)
 * [How to access a mysql database with code by TowardsAI](https://pub.towardsai.net/data-vizualization-with-sql-a-brief-guide-4be81f02c5a0) (Python)
 * [Good basic tutorial on R (R For The Intimated) by DataCamp](https://www.youtube.com/watch?v=Sd6c5riLQfE&list=PLHfe4A2DV-b2XDFl-9ytrcmQVZ9NNOEQS&ab_channel=RfortheIntimidated) (R)
+* [R Cookbook website](http://www.cookbook-r.com/)
