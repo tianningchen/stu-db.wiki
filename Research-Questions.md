@@ -6,7 +6,7 @@ Upon finding this database, the broad range of data collected intrigued me. I th
 * Is there a common thread across people who have more/less freetime, romantic status, going out time, extracurricular time, and alcohol consumption on weekdays/ends?
 * How does reason for choosing a school change with family education status and educational support?
 
-# (3) Querying the Database
+# (3) Querying the Database with SQL
 To see a more detailed breakdown of what I looked at, please see this [Query_StuDB SQL Script](https://github.com/tianningchen/stu-db/blob/main/m3_query_studb.sql).
 * After building up the database, it's finally time to try a query and see what insights might come from it! I decided to look into something along the lines of my second question, taking a peek into the complex relationship between family and education.
 * At first, I tried looking at all of the factors I mentioned above, but I soon realized I would need to hone in on a few aspects to actually glean information from it. I tried multiple angles, but this question's results ended up intriguing me the most: **How does the family relationship score given by a student reflect the family's educational support of the student and the student's reason for even going to the school in the first place?**
