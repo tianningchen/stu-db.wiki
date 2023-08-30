@@ -52,6 +52,7 @@ After researching a better ggplot method outlined by this [STHDA ggheatmap artic
 
 ## Examining P-Value, too!
 After learning the mechanics of this kind of display with ggplot, I also found another cool [STHDA corrplot article](http://www.sthda.com/english/wiki/visualize-correlation-matrix-using-correlogram), and ended up learning how to do it using another package!! Corrplot was really cool because the tutorial showed me how it could examine statistical significance simultaneously.
+<br/>
 <img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/745cbe70-76c0-4bd4-b0de-082b8fcc6b14">
 
 # Larger Scale Correlogram Ideas
