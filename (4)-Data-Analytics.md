@@ -56,9 +56,16 @@ After learning the mechanics of this kind of display with ggplot, I also found a
 <img width="381" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/b5a87010-1a64-4511-b12f-73eca6255e4a">
 
 # Larger Scale Correlogram Ideas
-I realized that even if I was able to combine multiple correlation analysis algorithms onto one heatmap/correlogram, it still wouldn't be good enough because even if I normalize the scales of the correlation output values, it's still doesn't make sense to compare the output of different algorithms. For example, say I have Pearson's -1 to 1 scores for the correlation between two numerical variables and then I have Cramer's V 0 to 1 scores for the correlation between categorical variables, even if I can make both of them on a scale from 0 to 1 (say I take the absolute value of Pearson's), it still wouldn't make sense to compare the actual numbers because the underlying mechanism for determining the score is entirely different.
-Here, I decided to try going back to the data itself and standardizing the _values_ so that categorical variables could be turned into numerical ones. I'm not sure if this is acceptable practice either, but I wanted to see how it would go. 
+I realized that even if I was able to combine multiple correlation analysis algorithms onto one heatmap/correlogram, it still wouldn't be good enough because even if I normalize the scales of the correlation output values, it's still doesn't make sense to compare the output of different algorithms. For example, say I have Pearson's -1 to 1 scores for the correlation between two numerical variables and then I have Cramer's V 0 to 1 scores for the correlation between categorical variables, even if I can make both of them on a scale from 0 to 1 (say I take the absolute value of Pearson's), it still wouldn't make sense to compare the actual numbers because the underlying mechanism for determining the score is entirely different. 
 <br/>
+I also realized there was a difference between the numeric scales of the variables. Some of them were valued from 1-5 based on the student's self-evaluation, but some of them were assigned 1-4 based on given categories where "numeric: 1 - <2 hours, 2 - 2 to 5 hours, 3 - 5 to 10 hours, or 4 - >10 hours" -- this made me worried. Does this mess up the correlation algorithm since it's based on its own scale?? When I included the two categories with the quantitative but not exact-same-numeric scale, however, I still had some interesting and sensical results. Also, I finally got some statistically significant results (p<0.10) which also made sense, too!!
+<br/>
+<img width="250" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/ffc94585-b990-4859-b550-2ccce6abe32c">
+<img width="250" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/2ba25c2b-0693-434b-bf01-33146a8cd844">
+<br/>
+Then, I decided to try going back to the data itself and standardizing the _values_ so that categorical variables could be turned into numerical ones. I'm not sure if this is acceptable practice either, but I wanted to see how it would go. However, I ran into a problem trying to change the values. At this point, I had been working on this for a while, so I've decided to pause here for now!!! I might come back later when I have time :)
+<br/>
+
 
 # References
 > [Which correlation algorithm to use for which kinds of data](https://www.turintech.ai/four-methods-to-statistically-measure-your-data-correlation/) by TurinTech (python)
