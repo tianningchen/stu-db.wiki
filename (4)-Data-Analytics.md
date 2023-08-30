@@ -8,13 +8,13 @@ To start, I list below a short synopsis of my work broken down into hourly incre
 6. Basic R tutorial
 7. Basic R tutorial
 8. Basic R tutorial
-9. Try out basic R analyses first ([see test code](https://github.com/tianningchen/stu-db/blob/main/m4_testCorrs.R))
+9. Try out basic R analyses first ([see code](https://github.com/tianningchen/stu-db/blob/main/m4_testCorrs.R))
 10. Try out basic R analyses first
 11. Try out basic R analyses first
 12. Try out basic R analyses first
 13. Document cool findings + knowledge !!! (see below.) Rework my analysis plan.
 14. Review correlation algorithm techniques and realized I need to narrow down my correlation investigations to a smaller subset of the data, decided on variables
-15. Code/debug correlograms
+15. Code/debug correlograms ([see code](https://github.com/tianningchen/stu-db/blob/main/m4_finalCorrs.R))
 16. Code/debug correlograms
 17. Documentation of this github repo/wiki
 18. Documentation on this github repo/wiki
