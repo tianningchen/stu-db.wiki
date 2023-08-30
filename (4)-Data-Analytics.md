@@ -8,7 +8,7 @@ To start, I list below a short synopsis of my work broken down into hourly incre
 6. Basic R tutorial
 7. Basic R tutorial
 8. Basic R tutorial
-9. Try out basic R analyses first (see test code)
+9. Try out basic R analyses first ([see test code](https://github.com/tianningchen/stu-db/blob/main/m4_testCorrs.R))
 10. Try out basic R analyses first
 11. Try out basic R analyses first
 12. Try out basic R analyses first
