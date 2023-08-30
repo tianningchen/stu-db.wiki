@@ -53,7 +53,7 @@ After researching a better ggplot method outlined by this [STHDA ggheatmap artic
 ## Examining P-Value, too!
 After learning the mechanics of this kind of display with ggplot, I also found another cool [STHDA corrplot article](http://www.sthda.com/english/wiki/visualize-correlation-matrix-using-correlogram), and ended up learning how to do it using another package!! Corrplot was really cool because the tutorial showed me how it could examine statistical significance simultaneously.
 <br/>
-<img width="500" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/745cbe70-76c0-4bd4-b0de-082b8fcc6b14">
+<img width="381" alt="image" src="https://github.com/tianningchen/stu-db/assets/129107225/b5a87010-1a64-4511-b12f-73eca6255e4a">
 
 # Larger Scale Correlogram Ideas
 I realized that even if I was able to combine multiple correlation analysis algorithms onto one heatmap/correlogram, it still wouldn't be good enough because even if I normalize the scales of the correlation output values, it's still doesn't make sense to compare the output of different algorithms. For example, say I have Pearson's -1 to 1 scores for the correlation between two numerical variables and then I have Cramer's V 0 to 1 scores for the correlation between categorical variables, even if I can make both of them on a scale from 0 to 1 (say I take the absolute value of Pearson's), it still wouldn't make sense to compare the actual numbers because the underlying mechanism for determining the score is entirely different.
