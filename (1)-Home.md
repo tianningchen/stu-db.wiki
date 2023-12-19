@@ -1,7 +1,7 @@
 # Introduction
 Welcome to my wiki for my Student Database (stu-db) project! I hope to explore the interesting data linked below and hopefully learn some cool things about the students in this study as well data management in general!
 
-# Student Alcohol Consumptionhttps://github.com/tianningchen/stu-db/wiki/_new
+# Student Alcohol Consumption
 [This dataset](https://www.kaggle.com/datasets/uciml/student-alcohol-consumption) was provided by UCI Machine Learning through Kaggle. I will paste the supplementary information below.
 
 30 attributes for both student-mat.csv (Math course) and student-por.csv (Portuguese language course) datasets:
